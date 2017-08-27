@@ -1,0 +1,19 @@
+# WEEK 1, DUE Sept 5 (12am)
+### Assignment
+Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
+
+**Feel free to use anything from the Unity asset store, but please credit them properly in your project description**
+
+=================================================
+
+### Submitting Your Homework
+
+FORMAT:
+1. Your name
+2. itch.io Link to your WebGL project
+3. project description & personal reflection _(What is this project about? Why is this space meaningful to you? How do you feel when creating a simulation in Unity? Any blockers? What will you add if you have more time working on it? etc.)_
+
+==================
+
+**Please add the link to your homework below.** 
+_(and please don't delete anything else)_
