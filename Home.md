@@ -2,6 +2,8 @@
 ### Assignment
 Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
 
+Hint: primitives, terrain tool, light, material, camera position, asset store, image effects, particle system etc.
+
 _**Feel free to use anything from the Unity asset store, but please credit them properly in your project description**_
 
 =================================================
