@@ -66,12 +66,15 @@ Alex Ditavong
 
 
 Munro Hoberman
+
 [WebGL Test](https://redmoe.itch.io/week-1-webgl-test-not-still-life-still-glitched)
 
 
 Ian Hendreson
+
 [Trevi Fountain](https://hendo98.itch.io/week-1-)
 
 
 Cat Pavell
+
 [Scream ](https://pavec302.itch.io/scream-gamelab)
