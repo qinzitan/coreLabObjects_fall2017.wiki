@@ -8,14 +8,10 @@ _**Feel free to use anything from the Unity asset store, but please credit them 
 
 =================================================
 
-### Submitting Your Homework
-
 **Please add the link to your homework below.** 
 _(and please don't delete anything else)_
 
-
-=============================
-=============================
+=================================================
 
 
 # WEEK 1 - 01, DUE Aug 31 (in class)
