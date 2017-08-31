@@ -58,4 +58,5 @@ Alex Ditavong
 [starry night](https://alexdriand.itch.io/starry-tendrils)
 
 Munro Hoberman
-[WebGL Test (Not still life, which is glitched for uploading)](Munro Hoberman https://redmoe.itch.ioweek-1-webgl-test-not-still-life-still-glitched)
+Munro Hoberman
+[WebGL Test](https://redmoe.itch.io/week-1-webgl-test-not-still-life-still-glitched)
