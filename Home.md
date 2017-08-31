@@ -25,7 +25,7 @@ _The point here is to be creative. I'm not expecting something photo-realistic, 
 ### Submitting Your Homework
 
 FORMAT:
-1. Your name
+**1. Your name**
 2. itch.io Link to your WebGL project
 3. project description & personal reflection _(What is this project about? Why is this space meaningful to you? How do you feel when creating a simulation in Unity? Any blockers? What will you add if you have more time working on it? etc.)_
 
@@ -34,7 +34,7 @@ FORMAT:
 **Please add the link to your homework below.** 
 _(and please don't delete anything else)_
 
-Qinzi Tan  
+**Qinzi Tan ** 
 [It's a tree](https://qinzitan.itch.io/tree)
 
 **Tiga Wu**  
