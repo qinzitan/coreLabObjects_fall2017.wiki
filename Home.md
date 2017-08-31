@@ -37,7 +37,7 @@ _(and please don't delete anything else)_
 Qinzi Tan
 [It's a tree](https://qinzitan.itch.io/tree)
 
-** Tiga Wu **
+Tiga Wu
 [Journey to the One](https://wengwengweng.itch.io/journeytotheone)
 > a maze inspired by Pharoah Sander's "Journey to the One"
 
@@ -56,3 +56,6 @@ Natasha Tolia
 
 Alex Ditavong
 [starry night](https://alexdriand.itch.io/starry-tendrils)
+
+Munro Hoberman
+[WebGL Test (Not still life, which is glitched for uploading)](Munro Hoberman https://redmoe.itch.ioweek-1-webgl-test-not-still-life-still-glitched)
