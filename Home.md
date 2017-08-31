@@ -35,34 +35,43 @@ FORMAT:
 _(and please don't delete anything else)_
 
 Qinzi Tan
+
 [It's a tree](https://qinzitan.itch.io/tree)
 
 **Tiga Wu**
 [Journey to the One](https://wengwengweng.itch.io/journeytotheone)
 > a maze inspired by Pharoah Sander's "Journey to the One"
 
+
 Ashley Garay
 [Cemetery!](https://lagravy.itch.io/week1-voxel-hw-cemetary)
+
 
 Madeleine Guinness
 https://guinm773.itch.io/herzog-de-mueron-
 I created a replica of the Beirut Terraces, a high rise building designed by Herzog and DeMueron.
 
+
 Rebecca Ruvalcaba
 [Jade Jaguar of Chichen Itza](https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza)
 I created a still life of the Jade Jaguar and El Castillo, the large pyramid from the Mayan Ruins known as Chichen Itza.​
 
+
 Natasha Tolia
 [Still Life!](https://ntolia.itch.io/week1)
+
 
 Alex Ditavong
 [starry night](https://alexdriand.itch.io/starry-tendrils)
 
+
 Munro Hoberman
 [WebGL Test](https://redmoe.itch.io/week-1-webgl-test-not-still-life-still-glitched)
 
+
 Ian Hendreson
 [Trevi Fountain](https://hendo98.itch.io/week-1-)
+
 
 Cat Pavell
 [Scream ](https://pavec302.itch.io/scream-gamelab)
