@@ -37,6 +37,9 @@ _(and please don't delete anything else)_
 Qinzi Tan
 [It's a tree](https://qinzitan.itch.io/tree)
 
+Tiga Wu
+[Journey to the One](https://wengwengweng.itch.io/journeytotheone)
+
 Ashley Garay
 [Cemetery!](https://lagravy.itch.io/week1-voxel-hw-cemetary)
 
