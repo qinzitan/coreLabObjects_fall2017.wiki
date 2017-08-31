@@ -40,3 +40,5 @@ Qinzi Tan
 Ashley Garay
 [Cemetery!](https://lagravy.itch.io/week1-voxel-hw-cemetary)
 
+Rebecca Ruvalcaba
+[https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza](https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza)
