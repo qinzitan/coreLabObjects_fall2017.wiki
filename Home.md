@@ -58,5 +58,4 @@ Alex Ditavong
 [starry night](https://alexdriand.itch.io/starry-tendrils)
 
 Munro Hoberman
-Munro Hoberman
 [WebGL Test](https://redmoe.itch.io/week-1-webgl-test-not-still-life-still-glitched)
