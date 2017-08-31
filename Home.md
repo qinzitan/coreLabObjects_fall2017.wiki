@@ -1,10 +1,26 @@
-# WEEK 1, DUE Sept 5 (12am)
+# WEEK 1 Thursday, DUE Sept 5 (12am)
 ### Assignment
 Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
 
-Hint: primitives, terrain tool, light, material, camera position, asset store, image effects, particle system etc.
+*primitives, terrain tool, light, material, camera position, asset store, image effects, particle system etc.
 
 _**Feel free to use anything from the Unity asset store, but please credit them properly in your project description**_
+
+=================================================
+
+### Submitting Your Homework
+
+**Please add the link to your homework below.** 
+_(and please don't delete anything else)_
+
+
+============================
+
+# WEEK 1 Tuesday, DUE Aug 31 (in class)
+### Assignment
+Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
+
+_The point here is to be creative. I'm not expecting something photo-realistic, we all know Unity is not made for that. But how would you use your creativity to finish this assignment? Especially when you're limited to only several basic geometric primitives. Also I believe the process will enable you to get used to the basic control of Unity editor and to work in a 3D environment._
 
 =================================================
 
