@@ -39,6 +39,7 @@ Qinzi Tan
 
 Tiga Wu
 [Journey to the One](https://wengwengweng.itch.io/journeytotheone)
+> a maze inspired by Pharoah Sander's "Journey to the One"
 
 Ashley Garay
 [Cemetery!](https://lagravy.itch.io/week1-voxel-hw-cemetary)
@@ -52,5 +53,3 @@ Rebecca Ruvalcaba
 
 Natasha Tolia
 [Still Life!](https://ntolia.itch.io/week1)
-
-[scream]([scream]([Scream](https://pavec302.itch.io/scream-gamelab)))
