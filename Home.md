@@ -74,3 +74,6 @@ Ian Hendreson
 
 Cat Pavell
 [Scream ](https://pavec302.itch.io/scream-gamelab)
+
+Jacob Perez  
+[BIG ANT AAAAAA](https://falsehazard.itch.io/week1fixed)
