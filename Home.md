@@ -53,3 +53,6 @@ Rebecca Ruvalcaba
 
 Natasha Tolia
 [Still Life!](https://ntolia.itch.io/week1)
+
+Alex Ditavong
+[starry night](https://alexdriand.itch.io/starry-tendrils)
