@@ -1,4 +1,4 @@
-# WEEK 1 Thursday, DUE Sept 5 (12am)
+# WEEK 1 - 02, DUE Sept 5 (12am)
 ### Assignment
 Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
 
@@ -16,7 +16,11 @@ _(and please don't delete anything else)_
 
 ============================
 
-# WEEK 1 Tuesday, DUE Aug 31 (in class)
+
+
+
+
+# WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
 Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
 
