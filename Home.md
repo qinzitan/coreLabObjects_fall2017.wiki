@@ -43,9 +43,6 @@ Tiga Wu
 Ashley Garay
 [Cemetery!](https://lagravy.itch.io/week1-voxel-hw-cemetary)
 
-Rebecca Ruvalcaba
-[https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza](https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza)
-
 Madeleine Guinness
 https://guinm773.itch.io/herzog-de-mueron-
 I created a replica of the Beirut Terraces, a high rise building designed by Herzog and DeMueron.
