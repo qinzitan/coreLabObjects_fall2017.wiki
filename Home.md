@@ -49,3 +49,6 @@ I created a replica of the Beirut Terraces, a high rise building designed by Her
 
 Rebecca Ruvalcaba
 [Jade Jaguar of Chichen Itza](https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza)
+
+Natasha Tolia
+[Still Life!](https://ntolia.itch.io/week1)
