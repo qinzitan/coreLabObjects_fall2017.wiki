@@ -34,46 +34,45 @@ FORMAT:
 **Please add the link to your homework below.** 
 _(and please don't delete anything else)_
 
-**Qinzi Tan ** 
+**Qinzi Tan**  
 [It's a tree](https://qinzitan.itch.io/tree)
 
 **Tiga Wu**  
 [Journey to the One](https://wengwengweng.itch.io/journeytotheone)
 > a maze inspired by Pharoah Sander's "Journey to the One"
 
-
-Ashley Garay  
+**Ashley Garay**  
 [Cemetery!](https://lagravy.itch.io/week1-voxel-hw-cemetary)
 
 
-Madeleine Guinness  
+**Madeleine Guinness**   
 https://guinm773.itch.io/herzog-de-mueron-  
 I created a replica of the Beirut Terraces, a high rise building designed by Herzog and DeMueron.
 
 
-Rebecca Ruvalcaba  
+**Rebecca Ruvalcaba**  
 [Jade Jaguar of Chichen Itza](https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza)  
 I created a still life of the Jade Jaguar and El Castillo, the large pyramid from the Mayan Ruins known as Chichen Itza.​
 
 
-Natasha Tolia  
+**Natasha Tolia**  
 [Still Life!](https://ntolia.itch.io/week1)
 
 
-Alex Ditavong  
+**Alex Ditavong**  
 [starry night](https://alexdriand.itch.io/starry-tendrils)
 
 
-Munro Hoberman  
+**Munro Hoberman**  
 [WebGL Test](https://redmoe.itch.io/week-1-webgl-test-not-still-life-still-glitched)
 
 
-Ian Hendreson  
+**Ian Hendreson**  
 [Trevi Fountain](https://hendo98.itch.io/week-1-)
 
 
-Cat Pavell  
+**Cat Pavell**  
 [Scream ](https://pavec302.itch.io/scream-gamelab)
 
-Jacob Perez  
+**Jacob Perez**  
 [BIG ANT AAAAAA](https://falsehazard.itch.io/week1fixed)
