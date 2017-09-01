@@ -64,7 +64,7 @@ I created a still life of the Jade Jaguar and El Castillo, the large pyramid fro
 
 
 **Munro Hoberman**  
-[WebGL Test](https://redmoe.itch.io/week-1-webgl-test-not-still-life-still-glitched)
+[Remerged and working now!](https://redmoe.itch.io/week-1-webgl-test-not-still-life-still-glitched)
 
 
 **Ian Hendreson**  
