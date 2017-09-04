@@ -4,7 +4,7 @@ Pick a landscape/space (either in real physical world or in a fantasy environmen
 
 *primitives, terrain tool, light, material, camera position, asset store, image effects, particle system etc.
 
-_**Feel free to use anything from the Unity asset store, but please credit them properly in your project description**_
+_**Feel free to use anything from the Unity asset store/online, but please credit them properly in your project description**_
 
 =================================================
 
