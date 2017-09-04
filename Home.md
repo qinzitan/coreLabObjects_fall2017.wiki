@@ -15,6 +15,9 @@ Don't forget your Description. _(What is this project about? Why is this space m
 
 =================================================
 
+Munro Hoberman
+Terrain from old Bionicles Myst-like game. Has a very alien yet serene feeling to it. -Continued on itch.io desc.
+[Landscape](https://redmoe.itch.io/week-2-landscape)
 
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
