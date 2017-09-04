@@ -69,6 +69,7 @@ I created a still life of the Jade Jaguar and El Castillo, the large pyramid fro
 
 **Ian Hendreson**  
 [Trevi Fountain](https://hendo98.itch.io/week-1-)
+I created a replica of the Trevi Fountain located in Rome.  
 
 
 **Cat Pavell**  
