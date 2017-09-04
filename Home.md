@@ -10,6 +10,7 @@ _**Feel free to use anything from the Unity asset store, but please credit them 
 
 **Please add the link to your homework below.** 
 _(and please don't delete anything else)_
+_ Description: (What is this project about? Why is this space meaningful to you? How do you feel when creating a simulation in Unity? Any blockers? What will you add if you have more time working on it? etc.)_
 
 =================================================
 
@@ -27,8 +28,7 @@ _The point here is to be creative. I'm not expecting something photo-realistic, 
 FORMAT:
 **1. Your name**
 2. itch.io Link to your WebGL project
-3. project description & personal reflection _(What is this project about? Why is this space meaningful to you? How do you feel when creating a simulation in Unity? Any blockers? What will you add if you have more time working on it? etc.)_
-
+3. project description & personal reflection
 ==================
 
 **Please add the link to your homework below.** 
