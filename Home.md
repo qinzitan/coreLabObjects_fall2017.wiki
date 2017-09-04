@@ -10,7 +10,7 @@ _**Feel free to use anything from the Unity asset store, but please credit them 
 
 **Please add the link to your homework below.** 
 _(and please don't delete anything else)_  
-_Description: (What is this project about? Why is this space meaningful to you? How do you feel when creating a simulation in Unity? Any blockers? What will you add if you have more time working on it? etc.)_
+Don't forget your Description: _(What is this project about? Why is this space meaningful to you? How do you feel when creating a simulation in Unity? Any blockers? What will you add if you have more time working on it? etc.)_
 
 =================================================
 
