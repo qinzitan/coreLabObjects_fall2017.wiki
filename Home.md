@@ -30,6 +30,10 @@ Alex Ditavong
 A lake from behind my house that I visited often
 [Percy](https://alexdriand.itch.io/percy)
 
+Jacob Perez
+Recreation of the cover of Oneohtrix Point Never's R plus 7
+(Track is Chrome Country) [HW 2](https://falsehazard.itch.io/r-plus-seven-week-2-hw)
+
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
 Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
