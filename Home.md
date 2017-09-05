@@ -22,6 +22,10 @@ Munro Hoberman- Terrain from old Myst-like game. -Continued on itch.io desc.
 (https://pavec302.itch.io/cats-environment)
 A representation of a family member's property I visit often.
 
+**Tiga Wu**  
+[Seaside Chill](https://wengwengweng.itch.io/seaside-chill)
+> psychedelic beach trip, music recorded by myself (some light and mesh rendering problem after webgl export, looks right when running in Unity editor)
+
 
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
