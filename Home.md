@@ -51,6 +51,10 @@ Assets store:
 Classic Skybox   
 Old Wooden Row Boat V2
 
+Lionel Miele-Herndon  
+[Yellahouse](https://miell534.itch.io/yellahouse)  
+This is the house I grew up in. My family lived in it for about 20 years, and it was special to me because I spent most of my childhood here. My grandparents lived next door, which was a great asset to the location. My parents named it "Yellahouse" because of its yellow color. I used a [3D model of a tree by Tomasz Armata](https://free3d.com/3d-model/tree-oak-v9-29481.html) and a [model of a Ford F-150 by user Nam123](https://free3d.com/3d-model/ford-f-150-raptor-34912.html). The sound effects are [birds chirping by YouTube user Demo](https://www.youtube.com/watch?v=6wqcni74cM4).
+
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
 Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
