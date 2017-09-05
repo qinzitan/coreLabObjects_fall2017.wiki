@@ -38,6 +38,9 @@ Ian Henderson
 [Taos Ski Valley](https://hendo98.itch.io/week-1-taos-ski-valley-3d-model)
 The Purpose of this project was to create a landscape/space that is meaningful. I decided to create a Unity representation of the Taos Ski Valley in New Mexico. I grew up skiing and hiking in Taos so this landscape is reminiscent of fond memories. The overall simulation process took longer than anticipated but I am happy with the result. If I had more time I would have liked to include rocks and rock like texture, as well as make the camera circle the entire landscape. I also incorporated a Black dragon model by Dennis Haupt (3dhaupt) and the Game of Thrones theme song, composed by Ramin Djawadi, because they seemed to fit the mountain landscape I created. 
 
+Maddy Guinness- https://guinm773.itch.io/my-garden-
+For this project I decided to recreate my garden at home in London. I used a lot of 3D models from the asset store (sourced under my project in itch.io) as I really wanted to diversify the foliage as my garden looks pretty overgrown at the best of times. I was determined to move the camera and have it pan around by project. This proved harder that I first expected and I am annoyed that it still cuts off the back of my house from the scene. Overall I am happy with it as it as it is a true representation of my garden at home.
+
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
 Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
