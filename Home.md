@@ -44,6 +44,10 @@ For this project I decided to recreate my garden at home in London. I used a lot
 Rebecca Ruvalcaba [Vista Hermosa](https://rebeccaruva.itch.io/vista-hermosa)
 I recreated one of my favorite parks from my hometown of Los Angeles. Vista Hermosa means Beautiful View in Spanish, and the name speaks of the view of Downtown Los Angeles from the park. I added a vignette to evoke the feeling of a memory, since I see the park as a memory now looking back on my days spent there. The vignette was added from the Post Possessing Stack I installed from the asset store. I also used trees and shrubs from the Nature Stater Kit 2 from the assets store. My clouds were created by modifying the article Systems DustStorm prefab. I added an animation to set the scene of the park and included background music made by Kevin MacLeod (downloaded from https://incompetech.com/).
 
+Lionel Miele-Herndon  
+[Yellahouse](https://miell534.itch.io/yellahouse)  
+This is the house I grew up in. My family lived in it for about 20 years, and it was special to me because I spent most of my childhood here. My grandparents lived next door, which was a great asset to the location. My parents named it "Yellahouse" because of its yellow color. I used a [3D model of a tree by Tomasz Armata](https://free3d.com/3d-model/tree-oak-v9-29481.html)​ and a [model of a Ford F-150 by user Nam123](https://free3d.com/3d-model/ford-f-150-raptor-34912.html).​ The sound effects are ​[bird chirping sound effects by YouTube user Demo](https://www.youtube.com/watch?v=6wqcni74cM4).
+
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
 Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
