@@ -26,6 +26,9 @@ A representation of a family member's property I visit often.
 [Seaside Chill](https://wengwengweng.itch.io/seaside-chill)
 > psychedelic beach trip (some light and mesh rendering problem after webgl export, looks right when running in Unity editor & music recorded in my bedroom)
 
+Alex Ditavong
+A lake from behind my house that I visited often
+[Percy](https://alexdriand.itch.io/percy)
 
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
