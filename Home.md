@@ -27,7 +27,7 @@ A representation of a family member's property I visit often.
 > psychedelic beach trip (some light and mesh rendering problem after webgl export, looks right when running in Unity editor & music recorded in my bedroom)
 
 Alex Ditavong
-A lake from behind my house that I visited often
+For this project, I decided to create the lake behind my house that I visited often. Most days, after school, instead of driving back home, I would drive to the lake to relax and de-stress. When creating this scene in Unity, it was a bit strange to place the water in, and put in the islands. If I had more time, I would try to move the camera around and try to make the water more realistic.
 [Percy](https://alexdriand.itch.io/percy)
 
 Jacob Perez
