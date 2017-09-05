@@ -55,9 +55,9 @@ Lionel Miele-Herndon
 [Yellahouse](https://miell534.itch.io/yellahouse)  
 This is the house I grew up in. My family lived in it for about 20 years, and it was special to me because I spent most of my childhood here. My grandparents lived next door, which was a great asset to the location. My parents named it "Yellahouse" because of its yellow color. I used a [3D model of a tree by Tomasz Armata](https://free3d.com/3d-model/tree-oak-v9-29481.html) and a [model of a Ford F-150 by user Nam123](https://free3d.com/3d-model/ford-f-150-raptor-34912.html). The sound effects are [birds chirping by YouTube user Demo](https://www.youtube.com/watch?v=6wqcni74cM4).
 
-**Natasha Tolia**
-[California Redwoods](https://ntolia.itch.io/california-redwoods)
-This is based on hiking trips I used to go on as a kid. Hiking/camping in the redwoods is really popular in northern California and I have a lot of childhood memories attached to it. When I was younger and more imaginative, when we would run into old run down mountain houses or shacks I'd get kind of freaked out thinking about what might be in there, and that's what the shack scene is inspired by.
+**Natasha Tolia**  
+[California Redwoods](https://ntolia.itch.io/california-redwoods)  
+This is based on hiking trips I used to go on as a kid. Hiking/camping in the redwoods is really popular in northern California and I have a lot of childhood memories attached to it. When I was younger and more imaginative, when we would run into old run down mountain houses or shacks I'd get kind of freaked out thinking about what might be in there, and that's what the shack scene is inspired by.  
 Asset sources from Asset store: Old Lamp 1.0 by Indomi, Steel Window by Rakshi Games, High Quality Realistic Wood Textures - Mega Pack 1.0 by mezanix, Blood splatter decal package 1.0 by NorSat Entertainment.
 
 # WEEK 1 - 01, DUE Aug 31 (in class)
