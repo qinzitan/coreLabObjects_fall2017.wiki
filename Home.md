@@ -18,6 +18,11 @@ Don't forget your Description. _(What is this project about? Why is this space m
 Munro Hoberman- Terrain from old Myst-like game. -Continued on itch.io desc.
 [Landscape](https://redmoe.itch.io/week-2-landscape)
 
+[Cat Pavell]
+(https://pavec302.itch.io/cats-environment)
+A representation of a family member's property I visit often.
+
+
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
 Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
