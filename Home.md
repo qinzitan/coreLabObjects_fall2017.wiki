@@ -62,6 +62,12 @@ This is the house I grew up in. My family lived in it for about 20 years, and it
 This is based on hiking trips I used to go on as a kid. Hiking/camping in the redwoods is really popular in northern California and I have a lot of childhood memories attached to it. When I was younger and more imaginative, when we would run into old run down mountain houses or shacks I'd get kind of freaked out thinking about what might be in there, and that's what the shack scene is inspired by.  
 Asset sources from Asset store: Old Lamp 1.0 by Indomi, Steel Window by Rakshi Games, High Quality Realistic Wood Textures - Mega Pack 1.0 by mezanix, Blood splatter decal package 1.0 by NorSat Entertainment.
 
+**Ashley Garay**  
+[Breath of the Wild] (https://lagravy.itch.io/breath-of-the-wild)  
+This is based off of a location in Breath of the Wild that the player has to go to in order to get a memory to get a bonus scene at the end of the game. This game has completely changed how I felt about games. I've always loved playing them but this game was more of an immersive experience than any other I've played, except maybe Skyrim. However I've grown more attached to this game because of what the characters mean to me and that is something Skyrim can never accomplish. I would have added the horse statue but I couldn't find a 3d horse model that I liked.
+ 
+
+
 # WEEK 1 - 01, DUE Aug 31 (in class)
 ### Assignment
 Assignment: make a 3D still life in Unity based on a existed art piece (sculpture, painting, installation etc.)
