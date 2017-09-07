@@ -15,8 +15,9 @@ Don't forget your Description. _(What is this project about? Why is this space m
 
 =================================================
 
-Munro Hoberman- Terrain from old Myst-like game. -Continued on itch.io desc.
+**Munro Hoberman-**
 [Landscape](https://redmoe.itch.io/week-2-landscape)
+Terrain from old Myst-like game. It was really fun to add dynamic transitions between the terrain, since the original game uses hard cuts between moving. It was also interesting to see how the artist had laid out the space between each panel and kept a consistent sense of spatial awareness. I was able to extend the ocean through some editing of the water's stats. The seagulls have spatial sound assigned to them, so the closer you get to the statue, the louder they are, like in the original game.
 
 [Cat Pavell]
 (https://pavec302.itch.io/cats-environment)
