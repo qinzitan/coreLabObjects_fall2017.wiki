@@ -35,7 +35,9 @@ Recreation of the cover of Oneohtrix Point Never's R plus 7
 (Track is Chrome Country) [HW 2](https://falsehazard.itch.io/r-plus-seven-week-2-hw)
 
 Ian Henderson
+
 [Taos Ski Valley](https://hendo98.itch.io/week-1-taos-ski-valley-3d-model)
+
 The Purpose of this project was to create a landscape/space that is meaningful. I decided to create a Unity representation of the Taos Ski Valley in New Mexico. I grew up skiing and hiking in Taos so this landscape is reminiscent of fond memories. The overall simulation process took longer than anticipated but I am happy with the result. If I had more time I would have liked to include rocks and rock like texture, as well as make the camera circle the entire landscape. I also incorporated a Black dragon model by Dennis Haupt (3dhaupt) and the Game of Thrones theme song, composed by Ramin Djawadi, because they seemed to fit the mountain landscape I created. 
 
 Maddy Guinness- https://guinm773.itch.io/my-garden-
