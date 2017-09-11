@@ -7,7 +7,7 @@ Robe Goldberg Machine
 **Please add the link to your homework below.** 
 _(and please don't delete anything else)_  
   
-Don't forget your Description.
+
 =================================================
 
 # WEEK 1 - 02, DUE Sept 5 (12am)
