@@ -7,12 +7,11 @@ Robe Goldberg Machine
 **Please add the link to your homework below.** 
 _(and please don't delete anything else)_  
   
-   
-  
 _Format Example_  
 **Qinzi Tan**  
 [Robe Goldberg Machine](https://github.com/qinzitan/coreLabObjects_fall2017)  
-If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
+If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.  
+  
 
 =================================================
 
