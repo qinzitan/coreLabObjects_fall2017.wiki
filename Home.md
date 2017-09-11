@@ -44,8 +44,9 @@ The Purpose of this project was to create a landscape/space that is meaningful. 
 Maddy Guinness- https://guinm773.itch.io/my-garden-
 For this project I decided to recreate my garden at home in London. I used a lot of 3D models from the asset store (sourced under my project in itch.io) as I really wanted to diversify the foliage as my garden looks pretty overgrown at the best of times. I was determined to move the camera and have it pan around by project. This proved harder that I first expected and I am annoyed that it still cuts off the back of my house from the scene. Overall I am happy with it as it as it is a true representation of my garden at home.
 
-Rebecca Ruvalcaba [Vista Hermosa](https://rebeccaruva.itch.io/vista-hermosa)
-I recreated one of my favorite parks from my hometown of Los Angeles. Vista Hermosa means Beautiful View in Spanish, and the name speaks of the view of Downtown Los Angeles from the park. I added a vignette to evoke the feeling of a memory, since I see the park as a memory now looking back on my days spent there. The vignette was added from the Post Possessing Stack I installed from the asset store. I also used trees and shrubs from the Nature Stater Kit 2 from the assets store. My clouds were created by modifying the article Systems DustStorm prefab. I added an animation to set the scene of the park and included background music made by Kevin MacLeod (downloaded from https://incompetech.com/).
+**Rebecca Ruvalcaba**
+[Vista Hermosa](https://rebeccaruva.itch.io/vista-hermosa)
+> I recreated one of my favorite parks from my hometown of Los Angeles. Vista Hermosa means Beautiful View in Spanish, and the name speaks of the view of Downtown Los Angeles from the park. I added a vignette to evoke the feeling of a memory, since I see the park as a memory now looking back on my days spent there. The vignette was added from the Post Possessing Stack I installed from the asset store. I also used trees and shrubs from the Nature Stater Kit 2 from the assets store. My clouds were created by modifying the article Systems DustStorm prefab. I added an animation to set the scene of the park and included background music made by Kevin MacLeod (downloaded from https://incompetech.com/).
 
 **Changwoo Hahn**  
 [Jungle](https://changwoo624589.itch.io/2-jungle)  
