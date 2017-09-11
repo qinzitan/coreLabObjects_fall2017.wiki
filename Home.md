@@ -1,3 +1,20 @@
+# WEEK 2 - 02, DUE Sept 5 (12am)
+### Assignment
+Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
+
+*primitives, terrain tool, light, material, camera position, asset store, image effects, particle system etc.
+
+_**Feel free to use anything from the Unity asset store/online, but please credit them properly in your project description**_
+
+=================================================
+
+**Please add the link to your homework below.** 
+_(and please don't delete anything else)_  
+  
+Don't forget your Description. _(What is this project about? Why is this space meaningful to you? How do you feel when creating a simulation in Unity? Any blockers? What will you add if you have more time working on it? etc.)_
+
+=================================================
+
 # WEEK 1 - 02, DUE Sept 5 (12am)
 ### Assignment
 Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
