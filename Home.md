@@ -107,7 +107,7 @@ I created a replica of the Beirut Terraces, a high rise building designed by Her
 
 **Rebecca Ruvalcaba**  
 [Jade Jaguar of Chichen Itza](https://rebeccaruva.itch.io/jade-jaguar-of-chichen-itza)  
-I created a still life of the Jade Jaguar and El Castillo, the large pyramid from the Mayan Ruins known as Chichen Itza.​
+> I created a still life of the Jade Jaguar and El Castillo, the large pyramid from the Mayan Ruins known as Chichen Itza.​
 
 **Jacob Perez**
 {R PLUS 7} Recreation of the album cover https://falsehazard.itch.io/r-plus-seven-week-2-hw
