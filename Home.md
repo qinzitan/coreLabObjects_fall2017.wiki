@@ -1,4 +1,4 @@
-# WEEK 2 - 02, DUE Sept 12 (12pm)
+# WEEK 2, DUE Sept 12 (12pm)
 ### Assignment
 Robe Goldberg Machine
 
