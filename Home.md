@@ -35,7 +35,10 @@ I created a playful world full of farm animals, a donut, and a single eye-ball. 
 I created a short Rube Goldberg machine. I used the hammer from [here](https://free3d.com/3d-model/hammer-16825.html) and the bowl from [here](https://free3d.com/3d-model/simple-bowl-60681.html). I tried to add a hinge joint onto the hammer so it would hit the orange dominoes I created but I was unable to figure out how to get it to work properly. The cheer is found from [here](https://freesound.org/people/jessepash/sounds/139972/).  
 I don't know why it loops like that, it's pretty annoying actually.
   
+**Alex Ditavong**
+[Rube Goldberg](https://alexdriand.itch.io/rube-goldberg-machine)
 
+I made a very basic machine, as my laptop was pretty glitchy while making this. Audio is from Gorillaz.
 # WEEK 1 - 02, DUE Sept 5 (12am)
 ### Assignment
 Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
