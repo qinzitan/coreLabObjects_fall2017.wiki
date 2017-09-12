@@ -40,9 +40,9 @@ I don't know why it loops like that, it's pretty annoying actually.
 
 I made a very basic machine, as my laptop was pretty glitchy while making this. Audio is from Gorillaz.
 
-**Munro Hoberman**
-[Rube Goldberg](https://redmoe.itch.io/week-3-rube-machine)
-Has dominoes that fall over and such!
+**Munro Hoberman**   
+[Rube Goldberg](https://redmoe.itch.io/week-3-rube-machine)    
+Has dominoes that fall over and such!    
 
 # WEEK 1 - 02, DUE Sept 5 (12am)
 ### Assignment
