@@ -32,7 +32,7 @@ I created a playful world full of farm animals, a donut, and a single eye-ball. 
  **Ashley Garay**  
 [Rube Goldberg](https://lagravy.itch.io/rube-goldberg)  
   
-I created a short Rube Goldberg machine. I used the hammer from [here](https://free3d.com/3d-model/hammer-16825.html) and the bowl from [here](https://free3d.com/3d-model/simple-bowl-60681.html). I tried to add a hinge joint onto the hammer so it would hit the orange dominoes I created but I was unable to figure out how to get it to work properly. The cheer is found from [here[(https://freesound.org/people/jessepash/sounds/139972/).  
+I created a short Rube Goldberg machine. I used the hammer from [here](https://free3d.com/3d-model/hammer-16825.html) and the bowl from [here](https://free3d.com/3d-model/simple-bowl-60681.html). I tried to add a hinge joint onto the hammer so it would hit the orange dominoes I created but I was unable to figure out how to get it to work properly. The cheer is found from [here](https://freesound.org/people/jessepash/sounds/139972/).  
 I don't know why it loops like that, it's pretty annoying actually.
   
 
