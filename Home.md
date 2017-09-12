@@ -18,6 +18,10 @@ If you want to create a line break, end a line with two or more spaces, then hit
 **Rebecca Ruvalcaba**  
 [Blue Dragon's Playground](https://rebeccaruva.itch.io/blue-dragons-playground)  
 > This Rube Goldberg Machine was inspired by the dragons I found in the Unity Asset Store. I wanted my run through to be fun and go along with my small & lovely blue dragon. I created a C# script to make the music begin when the colored panels hit the floor. The ball pushes these rainbow panels to the first blue bar. I used hinge joints for the blue bar and the dragon. The egg-like ball continues on the bounce its way to the dragon, which then pushes another egg-like ball down the path to the ball brawl exit.
+
+**Lionel Miele-Herndon** . 
+[Mario Rube Goldberg](https://miell534.itch.io/rube-goldberg) . 
+A short rube goldberg machine animation with some sound effects and pictures. I used a picture of Mario from Nintendo and a short sound clip of Mario from Nintendo, as well as a sound effect of a stick hitting metal by www.freesound.org user lolamadeus.
   
 
 # WEEK 1 - 02, DUE Sept 5 (12am)
