@@ -52,8 +52,8 @@ Rube Goldberg Dungeon- I created a medieval dungeon that a sphere rolls through 
 **Changwoo Hahn**  
 [Physics](https://changwoo624589.itch.io/3-physics)
 
-**Natasha Tolia**
-[Rube Goldberg in Nature](https://ntolia.itch.io/rube-goldberg-machine)
+**Natasha Tolia**  
+[Rube Goldberg in Nature](https://ntolia.itch.io/rube-goldberg-machine)  
 I created a Rube Goldberg sequence made of wood in nature, to make something soothing to watch and listen to. This is based on something similar in a video I saw once where someone created a Rube Goldberg machine in a forest. Sources for audio and material in the description.
 
 # WEEK 1 - 02, DUE Sept 5 (12am)
