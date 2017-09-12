@@ -24,6 +24,10 @@ If you want to create a line break, end a line with two or more spaces, then hit
 [Mario Rube Goldberg](https://miell534.itch.io/rube-goldberg) . 
 
 A short rube goldberg machine animation with some sound effects and pictures. I used a picture of Mario from Nintendo and a short sound clip of Mario from Nintendo, as well as a sound effect of a stick hitting metal by www.freesound.org user lolamadeus.
+
+[Chella Man: Rube Goldberg](https://chellaman.itch.io/chella-man-rube-goldberg)
+
+I created a playful world full of farm animals, a donut, and a single eye-ball. The music is an instrumental from the Arctic Monkey's song, Arabella. It has a good beat; one of the pieces of music I can hear well with my cochlear implants. 
   
 
 # WEEK 1 - 02, DUE Sept 5 (12am)
