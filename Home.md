@@ -27,7 +27,13 @@ A short rube goldberg machine animation with some sound effects and pictures. I 
 
 [Chella Man: Rube Goldberg](https://chellaman.itch.io/chella-man-rube-goldberg)
 
-I created a playful world full of farm animals, a donut, and a single eye-ball. The music is an instrumental from the Arctic Monkey's song, Arabella. It has a good beat; one of the pieces of music I can hear well with my cochlear implants. 
+I created a playful world full of farm animals, a donut, and a single eye-ball. The music is an instrumental from the Arctic Monkey's song, Arabella. It has a good beat; one of the pieces of music I can hear well with my cochlear implants.  
+
+ **Ashley Garay**  
+[Rube Goldberg](https://lagravy.itch.io/rube-goldberg)  
+  
+I created a short Rube Goldberg machine. I used the hammer from [here](https://free3d.com/3d-model/hammer-16825.html) and the bowl from [here](https://free3d.com/3d-model/simple-bowl-60681.html). I tried to add a hinge joint onto the hammer so it would hit the orange dominoes I created but I was unable to figure out how to get it to work properly. The cheer is found from [here[(https://freesound.org/people/jessepash/sounds/139972/).  
+I don't know why it loops like that, it's pretty annoying actually.
   
 
 # WEEK 1 - 02, DUE Sept 5 (12am)
