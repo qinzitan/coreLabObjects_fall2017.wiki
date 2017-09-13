@@ -59,6 +59,10 @@ https://falsehazard.itch.io/hw-3
 [Rube Goldberg in Nature](https://ntolia.itch.io/rube-goldberg-machine)  
 I created a Rube Goldberg sequence made of wood in nature, to make something soothing to watch and listen to. This is based on something similar in a video I saw once where someone created a Rube Goldberg machine in a forest. Sources for audio and material in the description.
 
+Ian Henderson
+[Barrel Bowling-Rude Goldberg Machine](https://hendo98.itch.io/barrel-bowling-week2-3)
+>I created this Rude Goldberg machine to be simple and fun. I incorporated simple colors with some barrels, from the Unity asset store, and guitar music by lemoncreme from freesound.org with a C# script. The purpose of the contraption is to eventually knock a few of the barrels down, hence the name barrel bowling. 
+
 # WEEK 1 - 02, DUE Sept 5 (12am)
 ### Assignment
 Pick a landscape/space (either in real physical world or in a fantasy environment) that is important or meaningful to you, and build a digital version in Unity. _Artistic visual style is expected._
