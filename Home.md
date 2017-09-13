@@ -29,7 +29,7 @@ A short rube goldberg machine animation with some sound effects and pictures. I 
 
 I created a playful world full of farm animals, a donut, and a single eye-ball. The music is an instrumental from the Arctic Monkey's song, Arabella. It has a good beat; one of the pieces of music I can hear well with my cochlear implants.  
 
-**Tiga Wu**
+**Tiga Wu**  
 [SHINJUKUMAD](https://wengwengweng.itch.io/shinjukumad)
 > Name from a Kōji Wakamatsu film "SHINJUKU MAD", this simulation has nothing to do with the name.
 
