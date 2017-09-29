@@ -1,3 +1,21 @@
+# WEEK 3-4, DUE Sept 29 (12am)
+### Assignment
+Simple Walking Simulator/Puzzle Game
+
+=================================================
+
+**Please add the link to your homework below.** 
+_(and please don't delete anything else)_  
+  
+_Format Example_  
+**Qinzi Tan**  
+[YOUR GAME NAME](https://github.com/qinzitan/coreLabObjects_fall2017)  
+If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.  
+  
+
+=================================================
+  
+
 # WEEK 2, DUE Sept 12 (12pm)
 ### Assignment
 Robe Goldberg Machine
