@@ -21,8 +21,9 @@ If you want to create a line break, end a line with two or more spaces, then hit
 **Ian Henderson**  
 [Labyrinth](https://hendo98.itch.io/simple-maze-week-4)
 
-**Maddy Guinness**
-[Glass Maze] (https://guinm773.itch.io/glass-maze)
+**Maddy Guinness**  
+
+[Glass Maze](https://guinm773.itch.io/glass-maze) 
 
 
 =================================================
