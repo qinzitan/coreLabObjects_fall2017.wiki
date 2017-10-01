@@ -30,7 +30,11 @@ If you want to create a line break, end a line with two or more spaces, then hit
 
 **Ashley Garay**  
 [Haunted Corn Maze](https://lagravy.itch.io/haunted-corn-maze-wip)  
-I'm going to see the tutor tomorrow to help me with the c# code.
+I'm going to see the tutor tomorrow to help me with the c# code.  
+
+**Lionel Miele-Herndon**  
+[Podium Parkour Puzzle](https://miell534.itch.io/p-p-p)  
+Find hidden buttons and move podiums to parkour your way to the end. Assets used: stone scraping sound by freesound.org user dslrguide, button pressed sound by freesound.org user Coral_Island_Studios, and brick textures by Alexander Sabilin  
 
 =================================================
   
