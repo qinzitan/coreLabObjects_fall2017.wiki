@@ -11,7 +11,10 @@ _Format Example_
 **Qinzi Tan**  
 [YOUR GAME NAME](https://github.com/qinzitan/coreLabObjects_fall2017)  
 If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.  
-  
+
+**Jacob Perez**
+[PARADISE ROUGH SLEEPER](https://falsehazard.itch.io/paradise-rough-sleeper)
+
 **Changwoo Hahn**  
 [Nightmare](https://github.com/qinzitan/coreLabObjects_fall2017/wiki/Home/_edit)
   
