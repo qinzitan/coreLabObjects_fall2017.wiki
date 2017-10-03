@@ -4,12 +4,9 @@
 
 Requirements:   
 (1) Swap the cube to real 3D building model.  
-(2) Instead of creating one building at the CityMaker's position every step, let the city maker create two buildings every step, one on its right side, the other one on its left side. So it will look like a street and have buildings on both sides. (see below)  
-* Hint: you'll need to use instantiate() twice  
+(2) Instead of creating one building at the CityMaker's position every step, let the city maker create two buildings every step, one on its right side, the other one on its left side. So it will look like a street and have buildings on both sides.  
 (3) Enable the instantiated city maker to rotate at different angles randomly, but not only limited to 90 degrees. (not too random either, be a good urban planner, try with 45 degree first maybe)  
 (4) Use more than one building prefabs, and figure out the way to swap between different models randomly. So the city will look fancier and more vivid.  
-* Hint: you may need another randomNumber for building swapping.  
-* Should the chance of constructing a fancier-looking building be smaller than the chance of making a normal building? (We only have one empire state building.)  
 (5) Add some keyboard interaction to re-generate a new city.  
 (6) Reasonable camera position  
 
