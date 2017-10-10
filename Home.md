@@ -1,4 +1,19 @@
-# WEEK 4, DUE Oct 3 (2pm)
+# WEEK 6, DUE Oct 7 (2pm)
+  
+**HOMEWORK: Instantiation + 3D Model.**
+
+=================================================
+
+**Please add the link to your homework below.** 
+_(and please don't delete anything else)_  
+  
+_Format Example_  
+**Qinzi Tan**  
+[YOUR GAME NAME](https://github.com/qinzitan/coreLabObjects_fall2017)  
+If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.  
+
+
+# WEEK 5, DUE Oct 3 (2pm)
   
 **HOMEWORK: keep working on the your generated city and try to be a good urban planner.**
 
